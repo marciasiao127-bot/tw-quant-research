@@ -1,0 +1,35 @@
+Hugging Face Spaces｜網站部署操作（2026-12-20）
+==============================================
+你目前的畫面：Space > Files > Upload files
+
+一、下載「HF_投資學正式網站_可上傳.zip」並解壓縮。
+二、進入解壓縮後的資料夾，直接將內部以下內容（不是整個ZIP）拖到Space的Upload files畫面：
+    app.py
+    requirements.txt
+    README.md
+    data/（整個子資料夾）
+    assets/（整個子資料夾）
+    上傳操作說明.txt（可不上傳）
+
+三、確認Space檔案清單：根目錄必須看到app.py、requirements.txt、README.md；data/、assets/保有各自子路徑。
+四、Commit changes欄寫「部署量化選股研究網站」；按下提交（Commit directly to the main branch）。
+五、等待Space完成重建後，切換上方App標籤檢查分頁是否顯示。
+
+重要：本包只含經確認的固定10檔、Stage4G33舊版前20名摘要，以及封存模型圖。
+尚缺真正Stage6B/6D完整CSV，為防止舊測試假資料混入，未在包內提供假的41檔名單。
+
+如何補上完整ABCD與50檔：
+A. 在Google Colab把原「HF_STAGE6B_網站正式資料/ABCD_正式100筆.csv」下載、
+   並改名為「abcd_100.csv」，上傳到Space的「data」資料夾。
+B. 把「HF_STAGE6D_網站主表與股價來源/02_50檔研究股票主表.csv」下載、
+   改名為「stocks_50.csv」，也上傳到Space的「data」資料夾。
+C. 重啟/重建後程式會自動稽核100筆、41檔、四方案各25與交集1817，
+   條件通過才正式呈現完整股票清單。
+D. 不要把本包的「abcd_100_TEMPLATE.csv」或「stocks_50_TEMPLATE.csv」更名當成真正資料。
+
+若已存在其他版本的app.py：上傳本包的app.py會取代舊主程式。
+建議在Files先確認舊版已有commit紀錄（可回復）；
+如果你要保留原Space的其他改版，先從Files下載舊app.py備份。
+
+資料安全：不要將TEJ原始明細CSV、未授權的FinLab/完整行情資料、帳密、API token上傳到公開Space。
+本包沒有直接登入或變更你的Space，仍須你在網頁按下Commit。

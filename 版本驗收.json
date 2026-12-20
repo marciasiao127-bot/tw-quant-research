@@ -1,0 +1,70 @@
+{
+  "version": "HF-v4-20261220",
+  "validated": [
+    "python_syntax",
+    "gradio_6.5.1_component_construction",
+    "10_case_rows",
+    "20_top20_rows",
+    "6_model_tabs",
+    "ABCD_no_dummy_data"
+  ],
+  "research_caveat": "ABCD and 50 full original CSV must be supplied separately; top20 is prior safety regime; M1–M5 archive figures not PIT-certified",
+  "files": {
+    "README.md": {
+      "bytes": 2558,
+      "sha256": "3001d0937501572a4f7a810cb6e0e962fdbc47edbdf9f8b9d2a426c673232f66"
+    },
+    "app.py": {
+      "bytes": 27756,
+      "sha256": "a22a60ad1cc3389418fc43981aafd01c4a4c1a76e2e9db003b7cd23acb5cb9ec"
+    },
+    "assets/01_Model1_CAPM_SML.png": {
+      "bytes": 162585,
+      "sha256": "9372fd00fbf08d2a5c62c04a5d7b9007fa6103391169f29aceeb8ab9f2a47ec1"
+    },
+    "assets/02_Model2_MultiFactor_CNN.png": {
+      "bytes": 97108,
+      "sha256": "136624585e23dc9656ce13bf1f972de5c8011b4cdd1d3584b44ec018f93e2c67"
+    },
+    "assets/03_Model3_Momentum_FScore.png": {
+      "bytes": 179178,
+      "sha256": "0cf6a8e7724f24a5d42b8d6e1c3d2a1e7f50e32a851785a0a0116cc02ff68868"
+    },
+    "assets/04_Model4_Markowitz_CAL.png": {
+      "bytes": 541578,
+      "sha256": "32790db26e30a18753c9d7a0b11c965f94edffa1b70be623444de86762d5c8cc"
+    },
+    "assets/05_Model5_VIX_Stress_Test.png": {
+      "bytes": 126156,
+      "sha256": "5beb587cb09d4d50017ca8c908d3b21ac9b14e138ef0bd6109f2139c2d9afa67"
+    },
+    "assets/06_Model6_Return_vs_MDD.png": {
+      "bytes": 160172,
+      "sha256": "355518b1dba5efa57f8efe067d47be41160bf0ebf3d36924a79d6f7d57ebd1ea"
+    },
+    "data/abcd_100_TEMPLATE.csv": {
+      "bytes": 201,
+      "sha256": "037c558253905f4868a51c1e81a3a94cd6c39819fc5ac4132e328819b760b653"
+    },
+    "data/five_dimension_top20.csv": {
+      "bytes": 1915,
+      "sha256": "164ead6507f58ff08f1bb97b047e23a7350ef2c22fc5c6af3bce49def2008bb0"
+    },
+    "data/fixed_10.csv": {
+      "bytes": 722,
+      "sha256": "e3b88257cfc3687f6f775124956b3b5d906cfd117c4e99590ef943e1bc99ab0c"
+    },
+    "data/stocks_50_TEMPLATE.csv": {
+      "bytes": 59,
+      "sha256": "d779b28a9757b796fb43b883fd385ac4e01d89cb3b651f32cbe915603458b6d2"
+    },
+    "requirements.txt": {
+      "bytes": 117,
+      "sha256": "0dfc677b6231c39bdcd0c7d7ce59fe7e6b06dcde53eec389f4e0396f1f05a49a"
+    },
+    "上傳操作說明.txt": {
+      "bytes": 2119,
+      "sha256": "ab894266dda0ab9c37d0695d524fded22fcbadeea138aba4bcd4f1506b2a1023"
+    }
+  }
+}
